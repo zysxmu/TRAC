@@ -1,4 +1,4 @@
-# TRAC
+# Code for 'TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation'
 
 TRAC implementations for SkyReels-V2-DF-1.3B-540P and FramePack-F1.
 
@@ -187,3 +187,18 @@ CUDA_VISIBLE_DEVICES=0 python -B framepack/vbench.py \
 ```
 
 This command generates every pair in the fixed 94-pair subset and runs the original nine-dimension VBench-I2V evaluator. Scores are saved to `outputs/framepack/vbench94/evaluation/score_summary.json`. Use `--stage evaluate` with the same arguments to evaluate an already completed run.
+
+
+If you find this code useful, please consider citing our paper:
+
+@misc{song2026tractrajectoryawarereuseadaptive,
+      title={TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation}, 
+      author={Jiaxing Song and Weiqi Yan and You Huang and Mingte Qiu and Huazhong Liu and Xiaofeng Zhu and Yunshan Zhong},
+      year={2026},
+      eprint={2610.02779},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2610.02779}, 
+}
+
+
