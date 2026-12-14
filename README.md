@@ -1,4 +1,4 @@
-# Code for 'TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation'
+# Code for 'TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation (https://arxiv.org/abs/2610.02779)'
 
 TRAC implementations for SkyReels-V2-DF-1.3B-540P and FramePack-F1.
 
@@ -191,6 +191,7 @@ This command generates every pair in the fixed 94-pair subset and runs the origi
 
 If you find this code useful, please consider citing our paper:
 
+```
 @misc{song2026tractrajectoryawarereuseadaptive,
       title={TRAC: Trajectory-aware Reuse and Adaptive Correction for Efficient Autoregressive Video Generation}, 
       author={Jiaxing Song and Weiqi Yan and You Huang and Mingte Qiu and Huazhong Liu and Xiaofeng Zhu and Yunshan Zhong},
@@ -200,5 +201,5 @@ If you find this code useful, please consider citing our paper:
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2610.02779}, 
 }
-
+```
 
