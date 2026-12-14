@@ -1,0 +1,35 @@
+name: trac
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.5.1+cu124
+      - torchvision==0.20.1+cu124
+      - numpy==1.26.4
+      - diffusers==0.31.0
+      - transformers==4.49.0
+      - tokenizers==0.21.1
+      - accelerate==1.6.0
+      - huggingface-hub==0.36.2
+      - safetensors==0.7.0
+      - sentencepiece==0.2.1
+      - opencv-python==4.10.0.84
+      - imageio==2.37.2
+      - imageio-ffmpeg==0.6.0
+      - pillow==12.0.0
+      - scikit-image==0.25.2
+      - scipy==1.15.3
+      - lpips==0.1.4
+      - einops==0.8.2
+      - easydict==1.13
+      - ftfy==6.3.1
+      - tqdm==4.67.3
+      - xfuser==0.4.5
+      - yunchang==0.6.4
+      - dashscope==1.25.14
+      - ninja
+      - packaging

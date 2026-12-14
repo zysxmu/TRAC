@@ -1,0 +1,17 @@
+{
+  "method": "FramePack_RCS_Robust_Pareto_DP",
+  "scope": "later",
+  "num_steps": 25,
+  "nodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    16,
+    17,
+    25
+  ],
+  "budget_full": 8
+}

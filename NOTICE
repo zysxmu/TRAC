@@ -1,0 +1,10 @@
+This implementation builds on SkyReels-V2, FlowCache, and MeanCache.
+Original copyright headers are retained in the source files.
+
+FramePack: https://github.com/lllyasviel/FramePack
+SkyReels-V2: https://github.com/SkyworkAI/SkyReels-V2
+FlowCache: https://github.com/mikeallen39/FlowCache
+VBench: https://github.com/Vchitect/VBench
+
+External code, model weights, and evaluation models remain subject to their
+respective upstream licenses and usage terms.
